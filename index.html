@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+    <!-- Notyf -->
+    <link rel="stylesheet" href="css/notyf.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Epunda+Sans:ital,wght@0,300..900;1,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/css-animation.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/media.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg animate__animated animate__bounceInDown">
+      <div class="container rounded-5 py-3">
+        <a class="navbar-brand d-flex justify-content-center align-items-center" href="#home">
+          <div class="img w-50">
+            <img src="images/nav-logo.png" class="w-100" alt="image-logo">
+          </div>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav ms-auto py-3 py-md-0">
+            <a class="nav-link py-2 px-3 my-2 text-center rounded-5 active fs-5" aria-current="page" href="#Home">Home</a>
+            <a class="nav-link py-2 px-3 my-2 text-center rounded-5 mx-1 fs-5" href="#News">News</a>
+            <a class="nav-link py-2 px-3 my-2 text-center rounded-5 mx-1 fs-5" href="#LiveCamearas">Live Cameras</a>
+            <a class="nav-link py-2 px-3 my-2 text-center rounded-5 mx-1 fs-5" href="#Photos">Photos</a>
+            <a class="nav-link py-2 px-3 my-2 text-center rounded-5 mx-1 fs-5" href="#Contact">Contact</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main class="container mt-2 overflow-hidden">
+      <div class="inner mt-2 mb-4 rounded-5 form py-3 animate__animated animate__bounceIn">
+        <h1 class="text-center text-white display-5 mt-3 fw-bold">How's the weather today?</h1>
+        <div class="w-75 mx-auto">
+          <label for="searchInput" class="text-white p-2 inner rounded-4 my-2">Enter city or country : </label>
+          <div class="d-flex justify-content-center align-items-center flex-column flex-md-row">
+            <input type="search" id="searchInput" class="form-control rounded-4 w-md-75">
+            <div class="btn btn-primary d-flex justify-content-center align-items-center ms-md-2 mt-3 mt-md-0 rounded-3" id="searchBtn">Search</div>
+          </div>
+        </div>
+      </div>
+      <div class="row gy-4 gx-0 gx-md-3">
+        <div class="col-md-7 h-100">
+          <div class="inner rounded-5 p-3 h-100 animate__animated animate__bounceInLeft">
+          <h2 class="text-white h4 p-2 inner rounded-4 mx-2 mt-3">Today :</h2>
+          <div class="inner p-2">
+            <div class="info d-flex justify-content-between align-items-center text-white pt-3 px-3 my-2 rounded-4">
+                <div class="d-flex"><i class="fa-solid fa-location-dot fs-2"></i><h2 class="fw-semibold ms-2">Cairo</h2></div>
+                <p class="fs-6 d-flex"><i class="fa-solid fa-calendar-days mt-1 mx-2 fs-5"></i><span>Friday,12September</span></p>
+            </div>
+            <div class="d-flex justify-content-between px-2">
+              <h3 class="display-1 fw-semibold text-white">24.3oC</h3>
+              <div><img src="images/sun.png" alt="photo"></div>
+            </div>
+            <p class="condition mx-2">Clear</p>
+          </div>
+          <div class="row p-2">
+            <div class="col-md-4">
+              <div class="inner">
+                <div class="info d-flex justify-content-between align-items-center flex-column text-white py-1 px-3 my-2 rounded-4">
+                  <div class="img my-2"><img src="images/icon-umberella@2x.png" alt="photo"></div>
+                  <p>20%</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="inner">
+                <div class="info d-flex justify-content-between align-items-center flex-column text-white py-1 px-3 my-2 rounded-4">
+                  <div class="img my-2"><img src="images/icon-wind@2x.png" alt="photo"></div>
+                  <p>18km/h</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="inner">
+                <div class="info d-flex justify-content-between align-items-center flex-column text-white py-1 px-3 my-2 rounded-4">
+                  <div class="img my-2"><img src="images/icon-compass@2x.png" alt="photo"></div>
+                  <p>East</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          </div>
+        </div>
+        <div class="col-md-5">
+          <div class="inner p-3 pb-4 rounded-5 h-100 animate__animated animate__bounceInRight">
+            <div class="info rounded-4 h-50 py-1 px-3 text-white d-flex justify-content-center align-items-center flex-column">
+              <h3>Saturday :</h3>
+              <div class="img"><img src="images/sun.png" alt="photo"></div>
+              <h5>38.1oC</h5>
+              <h6>24.1o</h6>
+              <p class="condition">Sunny</p>
+            </div>
+            <div class="info rounded-4 h-50 py-1 px-3 text-white d-flex justify-content-center align-items-center flex-column mt-3">
+              <h3>Sunday :</h3>
+              <div class="img"><img src="images/sun.png" alt="photo"></div>
+              <h5>38.1oC</h5>
+              <h6>24.1o</h6>
+              <p class="condition">Sunny</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="js/notyf.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>
